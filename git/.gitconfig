@@ -1,0 +1,14 @@
+[user]
+	signingkey = 60B79BD2509A0DEE
+	email = ashish.vaghela@nelkinda.com
+	name = Ashish Vaghela
+[commit]
+	gpgsign = true
+[rebase]
+	autostash = true
+[pull]
+	rebase = true
+[tag]
+	gpgSign = true
+[core]
+	autocrlf = input	

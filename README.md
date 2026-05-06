@@ -10,9 +10,9 @@ Covers: shell, git, Java, Node, AI coding tools (Claude Code + OpenCode), all ag
 
 ```bash
 # 1. Clone
-git clone git@github.com:ashishvaghela/dotfiles.git ~/.dotfiles
+git clone git@github.com:Ashish-CodeJourney/.doftiles.git ~/.dotfiles
 # or via HTTPS:
-git clone https://github.com/ashishvaghela/dotfiles.git ~/.dotfiles
+git clone https://github.com/Ashish-CodeJourney/.doftiles.git ~/.dotfiles
 
 # 2. Run installer
 cd ~/.dotfiles && bash install.sh

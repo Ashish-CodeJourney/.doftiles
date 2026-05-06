@@ -1,0 +1,8 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "instructions": [
+    "~/.claude/CLAUDE.md",
+    "~/.claude/skills/*/SKILL.md",
+    "~/.claude/agents/*.md"
+  ]
+}

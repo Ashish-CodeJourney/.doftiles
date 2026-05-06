@@ -1,0 +1,46 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Secrets — never commit
+*.env
+*.secret
+*credentials*
+*token*
+id_rsa
+id_ed25519
+!id_ed25519.pub
+agent.env
+
+# Claude runtime state — not config
+.claude.json
+.claude/history.jsonl
+.claude/sessions/
+.claude/session-env/
+.claude/shell-snapshots/
+.claude/cache/
+.claude/ide/
+.claude/paste-cache/
+.claude/file-history/
+.claude/mcp-needs-auth-cache.json
+.claude/.credentials.json
+.claude/.caveman-active
+.claude/plugins/         # plugin binaries, reinstalled by plugin manager
+.claude/settings.local.json
+
+# NVM — installed by script, not stored
+.nvm/
+
+# SDKMAN — installed by script, not stored
+.sdkman/
+
+# node_modules
+node_modules/
+
+# pnpm store
+.local/share/pnpm/
+
+# Backup files
+*.backup.*
+*.swp
+*.orig

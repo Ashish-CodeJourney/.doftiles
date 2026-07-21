@@ -275,11 +275,13 @@ if [[ "$SKIP_AI" == false ]]; then
     ok "Skills and agents installed"
   fi
 
-  # ── Claude plugins (caveman + frontend-design) ────────────────────────────
+  # ── Claude plugins (caveman + frontend-design + i-have-adhd) ──────────────
   if command -v claude &>/dev/null; then
-    info "Installing Claude plugins (caveman, frontend-design)..."
+    info "Installing Claude plugins (caveman, frontend-design, i-have-adhd)..."
     claude plugin install caveman@caveman 2>/dev/null || true
     claude plugin install frontend-design@claude-plugins-official 2>/dev/null || true
+    claude plugin marketplace add ayghri/i-have-adhd 2>/dev/null || true
+    claude plugin install i-have-adhd@i-have-adhd 2>/dev/null || true
     ok "Claude plugins installed (run 'claude' to verify)"
   fi
 

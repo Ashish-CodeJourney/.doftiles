@@ -439,3 +439,4 @@ These require interactive auth or hardware and can't be scripted:
 | [ohmyzsh/ohmyzsh](https://github.com/ohmyzsh/ohmyzsh) | Zsh framework |
 | [nvm-sh/nvm](https://github.com/nvm-sh/nvm) | Node version manager |
 | [sdkman/sdkman-cli](https://sdkman.io) | JVM version manager |
+| [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd) | ADHD productivity tool |

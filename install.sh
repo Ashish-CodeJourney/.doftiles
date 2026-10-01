@@ -96,6 +96,14 @@ if [[ "$SKIP_LINKS" == false ]]; then
     _link "$cmd" "$HOME/.claude/commands/$(basename "$cmd")"
   done
 
+  # shared custom skills
+  mkdir -p "$HOME/.agents/skills" "$HOME/.claude/skills"
+  for skill in "$DOTFILES_DIR/skills/"*; do
+    skill_name="$(basename "$skill")"
+    _link "$skill" "$HOME/.agents/skills/$skill_name"
+    _link "$HOME/.agents/skills/$skill_name" "$HOME/.claude/skills/$skill_name"
+  done
+
   # opencode
   mkdir -p "$HOME/.config/opencode"
   _link "$DOTFILES_DIR/opencode/opencode.json" "$HOME/.config/opencode/opencode.json"

@@ -39,6 +39,7 @@ That's it. The script installs all tools, symlinks all config files, and sets up
 │   ├── settings.json       # Claude Code settings (plugins, hooks, theme)
 │   ├── agents/             # 10 Claude Code / OpenCode agents
 │   └── commands/           # 5 slash commands
+├── skills/                 # Custom skills persisted across machines
 └── opencode/
     └── opencode.json       # OpenCode config (points at CLAUDE.md + skills)
 ```
@@ -256,7 +257,7 @@ Invoke in Claude Code: `/command-name` or OpenCode: `/command-name`
 
 ### Skills
 
-32 skills installed via [skills.sh](https://skills.sh). Live at `~/.claude/skills/` (symlinks to `~/.agents/skills/`).
+39 skills installed from curated sources and persisted custom sources. Live at `~/.claude/skills/` (symlinks to `~/.agents/skills/`).
 
 Load in Claude Code: `Load the tdd skill.` or `Use the typescript-strict skill.`
 
@@ -332,6 +333,17 @@ Load in Claude Code: `Load the tdd skill.` or `Use the typescript-strict skill.`
 | Skill | Purpose |
 |-------|---------|
 | `grill-me` | Relentless plan/design interrogation before building |
+
+#### Java & Spring (sivaprasadreddy/sivalabs-agent-skills)
+| Skill | Purpose |
+|-------|---------|
+| `apply-renovate-prs` | Apply open Renovate PR changes locally for combined verification |
+| `java-code-review` | Review Java changes for correctness, maintainability, and test gaps |
+| `jspecify` | Add and configure JSpecify nullability checking |
+| `pair-programming` | Collaborate through small, explicitly reviewed implementation steps |
+| `progen` | Scaffold Spring Boot projects with the ProGen CLI |
+| `spring-boot` | Build and test Spring Boot applications using recommended practices |
+| `spring-modulith-verifier` | Verify Spring Modulith package structure and boundaries |
 
 ---
 
@@ -434,6 +446,7 @@ These require interactive auth or hardware and can't be scripted:
 | [addyosmani/web-quality-skills](https://github.com/addyosmani/web-quality-skills) | Web quality skills (MIT) |
 | [pbakaus/impeccable](https://impeccable.style/skills/) | Design skills (Apache 2.0) |
 | [mattpocock/skills](https://skills.sh/mattpocock/skills/grill-me) | grill-me skill |
+| [sivaprasadreddy/sivalabs-agent-skills](https://github.com/sivaprasadreddy/sivalabs-agent-skills) | Java and Spring development skills |
 | [skills.sh](https://skills.sh) | Skills package manager |
 | [romkatv/powerlevel10k](https://github.com/romkatv/powerlevel10k) | Zsh prompt theme |
 | [ohmyzsh/ohmyzsh](https://github.com/ohmyzsh/ohmyzsh) | Zsh framework |
